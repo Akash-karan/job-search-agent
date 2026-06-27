@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: job-search-agent
+Version: 0.1.0
+Summary: Scheduled Apify job-search digest emailer for Product/UI/UX Designer roles.
+Requires-Python: >=3.9
+Requires-Dist: python-dotenv==1.0.1
+Requires-Dist: requests==2.32.3
